@@ -1,0 +1,162 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-surface font-sans text-slate-800 antialiased;
+  }
+
+  h1,
+  h2,
+  h3 {
+    @apply font-display text-slate-900;
+  }
+}
+
+@layer components {
+  /* —— Actions (10% accent — complementary to marine) —— */
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-amber-500 px-5 py-3 text-sm font-semibold text-slate-900 shadow-sm transition
+      hover:bg-amber-400 focus:outline-none focus:ring-2 focus:ring-amber-400 focus:ring-offset-2 disabled:opacity-50;
+  }
+
+  .btn-marine {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-marine-600 px-5 py-3 text-sm font-semibold text-white shadow-sm transition
+      hover:bg-marine-700 focus:outline-none focus:ring-2 focus:ring-marine-500 focus:ring-offset-2 disabled:opacity-50;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm font-medium text-slate-700 shadow-card transition
+      hover:border-slate-300 hover:bg-slate-50 focus:outline-none focus:ring-2 focus:ring-marine-500/30 focus:ring-offset-2;
+  }
+
+  .btn-danger {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-red-600 px-4 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-red-700;
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg px-3 py-2 text-sm font-medium text-slate-600 transition hover:bg-slate-100 hover:text-slate-900;
+  }
+
+  /* —— Form (grouped fields — proximity) —— */
+  .input-field {
+    @apply w-full rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm text-slate-900 shadow-sm transition
+      placeholder:text-slate-400 focus:border-marine-500 focus:outline-none focus:ring-2 focus:ring-marine-500/15;
+  }
+
+  .form-group {
+    @apply space-y-2;
+  }
+
+  .form-label {
+    @apply block text-sm font-medium text-slate-700;
+  }
+
+  /* —— Cards (figure-ground) —— */
+  .card {
+    @apply rounded-2xl border border-slate-200/80 bg-white p-6 shadow-card;
+  }
+
+  .card-interactive {
+    @apply card transition hover:border-marine-200 hover:shadow-card-hover;
+  }
+
+  /* —— KPI hierarchy —— */
+  .kpi-card {
+    @apply card flex flex-col gap-4 p-5;
+  }
+
+  .kpi-card-primary {
+    @apply kpi-card border-marine-200 bg-gradient-to-br from-marine-50 to-white ring-1 ring-marine-100;
+  }
+
+  .kpi-value {
+    @apply font-display text-3xl font-bold tracking-tight text-slate-900;
+  }
+
+  .kpi-label {
+    @apply text-caption font-medium uppercase tracking-wide text-slate-500;
+  }
+
+  /* —— Page structure —— */
+  .page-shell {
+    @apply mx-auto max-w-7xl space-y-block;
+  }
+
+  .page-header {
+    @apply mb-8 flex flex-wrap items-end justify-between gap-4 border-b border-slate-200/80 pb-6;
+  }
+
+  .page-title {
+    @apply font-display text-h1 text-slate-900;
+  }
+
+  .page-subtitle {
+    @apply mt-1 max-w-2xl text-body text-slate-500;
+  }
+
+  .section {
+    @apply space-y-4;
+  }
+
+  .section-title {
+    @apply font-display text-h2 text-slate-900;
+  }
+
+  .section-gap {
+    @apply mt-section;
+  }
+
+  /* —— Table —— */
+  .table-shell {
+    @apply card overflow-hidden p-0;
+  }
+
+  .data-table {
+    @apply w-full text-sm;
+  }
+
+  .data-table thead {
+    @apply border-b border-slate-200 bg-slate-50/80;
+  }
+
+  .data-table th {
+    @apply px-5 py-3.5 text-left text-xs font-semibold uppercase tracking-wider text-slate-500;
+  }
+
+  .data-table td {
+    @apply border-b border-slate-100 px-5 py-4 text-slate-700;
+  }
+
+  .data-table tbody tr {
+    @apply transition hover:bg-marine-50/40;
+  }
+
+  /* —— Badges —— */
+  .badge {
+    @apply inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-medium;
+  }
+
+  /* —— Nav groups (Gestalt proximity) —— */
+  .nav-group-label {
+    @apply mb-2 mt-6 px-3 text-[10px] font-semibold uppercase tracking-widest text-marine-400 first:mt-0;
+  }
+
+  /* —— Auth panel —— */
+  .auth-panel {
+    @apply flex min-h-screen bg-surface;
+  }
+
+  .auth-brand {
+    @apply relative hidden flex-1 flex-col justify-between overflow-hidden bg-marine-950 p-12 text-white lg:flex;
+  }
+
+  .auth-form-wrap {
+    @apply flex flex-1 items-center justify-center p-6 sm:p-10 lg:p-14;
+  }
+
+  .auth-card {
+    @apply w-full max-w-md space-y-8 rounded-2xl border border-slate-200/80 bg-white p-8 shadow-elevated sm:p-10;
+  }
+}
